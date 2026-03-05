@@ -4,8 +4,7 @@
 
 **An interactive employee management dashboard built with JavaScript and Bootstrap.**
 
-[**➥ Live Demo**](https://sarah-petrosyan.github.io/employees-dashboard/)
-
+[**➥ Live Demo**]
 </div>
 
 ---
